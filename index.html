@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Greeting Application</title>
+</head>
+<body>
+
+    <h2>Exercise 2: Greeting Application</h2>
+    
+    <label for="userName">Enter your name: </label>
+    <input type="text" id="userName" placeholder="Your name here...">
+    
+    <button onclick="greetUser()">Greet Me</button>
+    
+    <p id="greetingDisplay" style="font-weight: bold; color: blue;"></p>
+
+    <script>
+        function greetUser() {
+            // 1. Get the value typed into the input field
+            let name = document.getElementById("userName").value;
+            
+            // 2. Fallback check in case the input is empty
+            if (name.trim() === "") {
+                name = "Guest";
+            }
+            
+            // 3. Display the personalized greeting inside the paragraph element
+            document.getElementById("greetingDisplay").innerText = "Welcome to JavaScript, " + name + "!";
+        }
+    </script>
+
+</body>
+</html>
+
